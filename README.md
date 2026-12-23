@@ -1,37 +1,29 @@
-# Umbra para o Zed
+# Umbra
 
-Adaptação pessoal do tema Umbra, de Nuno Freire (greven), para o Zed.
+A recreation of [greven’s Umbra theme for Visual Studio Code](https://github.com/greven/umbra-vscode-theme), adapted for [Zed](https://zed.dev/). A dark theme inspired by Bear and GitHub’s syntax colors, with personal adjustments for Zed.
 
-## Temas
+## Installation
 
-- **Umbra**: versão anteriormente chamada Penumbra, com fundo escuro e destaques rosados.
-- **Umbra [antigo]**: versão anterior do Umbra, preservada como alternativa.
+1. Download the JSON files from [`themes/`](themes/).
+2. Copy them to `~/.config/zed/themes/` on macOS and Linux, or `%APPDATA%\Zed\themes\` on Windows.
+3. Restart Zed and run `theme selector: toggle` from the command palette.
+4. Select **Umbra**.
 
-## Instalação manual
+You can also clone this repository and select its folder using `zed: install dev extension`. It is not currently published in Zed’s extension catalog.
 
-Baixe os arquivos JSON de [`themes/`](themes/) e copie para a pasta de temas do Zed:
+## Themes
 
-- **Linux e macOS:** `~/.config/zed/themes/`
-- **Windows:** `%APPDATA%\Zed\themes\`
+- **Umbra** — the main theme, previously called Penumbra.
+- **Umbra [antigo]** — the earlier version, kept as an alternative.
 
-Reinicie o Zed e execute `theme selector: toggle` na paleta de comandos. Selecione **Umbra** ou **Umbra [antigo]**.
+If you previously installed `penumbra.json`, remove that copy to avoid duplicate entries in the theme selector.
 
-Se você já instalou o antigo `penumbra.json`, remova essa cópia para evitar uma opção duplicada no seletor.
+## Issues
 
-## Instalação como extensão de desenvolvimento
+For problems or suggestions specific to this Zed adaptation, please [open an issue](https://github.com/luuuuuqui/umbra-zed-theme/issues).
 
-Clone este repositório, execute `zed: install dev extension` na paleta de comandos do Zed e selecione a pasta clonada. Depois, escolha o tema no seletor.
+## Credits
 
-```sh
-git clone https://github.com/luuuuuqui/umbra-zed-theme.git
-```
+Original theme by [Nuno Freire (greven)](https://github.com/greven). Zed recreation and adjustments by [Lucas Duarte](https://github.com/luuuuuqui).
 
-O tema está disponível neste repositório; a publicação no catálogo de extensões do Zed é uma etapa separada.
-
-Consulte a documentação do Zed sobre [temas locais](https://zed.dev/docs/themes#local-themes) e [extensões de desenvolvimento](https://zed.dev/docs/extensions/developing-extensions).
-
-## Créditos e licença
-
-Tema original: Nuno Freire (greven), copyright 2020. Adaptação e ajustes para o Zed: Lucas Duarte.
-
-Distribuído sob a [licença MIT](LICENSE), preservando o aviso de copyright original.
+[MIT License](LICENSE).

@@ -3,5 +3,5 @@ name = "Umbra"
 version = "0.1.0"
 schema_version = 1
 authors = ["Lucas Duarte (luuuuuqui)"]
-description = "Adaptação pessoal do tema Umbra para o Zed."
+description = "A recreation of greven’s Umbra theme for Zed, with personal adjustments."
 repository = "https://github.com/luuuuuqui/umbra-zed-theme"
