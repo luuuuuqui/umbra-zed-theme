@@ -4,19 +4,12 @@ A recreation of [greven’s Umbra theme for Visual Studio Code](https://github.c
 
 ## Installation
 
-1. Download the JSON files from [`themes/`](themes/).
-2. Copy them to `~/.config/zed/themes/` on macOS and Linux, or `%APPDATA%\Zed\themes\` on Windows.
+1. Download [`umbra.json`](themes/umbra.json).
+2. Copy it to `~/.config/zed/themes/` on macOS and Linux, or `%APPDATA%\Zed\themes\` on Windows.
 3. Restart Zed and run `theme selector: toggle` from the command palette.
 4. Select **Umbra**.
 
 You can also clone this repository and select its folder using `zed: install dev extension`. It is not currently published in Zed’s extension catalog.
-
-## Themes
-
-- **Umbra** — the main theme, previously called Penumbra.
-- **Umbra [antigo]** — the earlier version, kept as an alternative.
-
-If you previously installed `penumbra.json`, remove that copy to avoid duplicate entries in the theme selector.
 
 ## Issues
 
