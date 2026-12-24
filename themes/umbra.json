@@ -134,11 +134,11 @@
             "color": "#97c4eb"
           },
           "comment": {
-            "color": "#8b888f",
+            "color": "#5c5757",
             "font_style": "italic"
           },
           "comment.doc": {
-            "color": "#a3a3a3",
+            "color": "#5c5757",
             "font_style": "italic"
           },
           "constant": {
