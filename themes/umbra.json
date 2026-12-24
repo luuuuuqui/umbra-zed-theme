@@ -27,7 +27,7 @@
         "ghost_element.disabled": "#1f1f1f",
         "drop_target.background": "#f35e6d26",
         "text": "#cccccc",
-        "text.muted": "#d1d1d1",
+        "text.muted": "#8b888f",
         "text.placeholder": "#6a6969",
         "text.disabled": "#6a6969",
         "text.accent": "#fc618d",
