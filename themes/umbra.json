@@ -44,7 +44,7 @@
         "panel.focused_border": "#f35e6d",
         "pane.focused_border": "#f35e6d",
         "pane_group.border": "#0d0c0c",
-        "tab_bar.background": "#0d0c0c",
+        "tab_bar.background": "#121212",
         "tab.active_background": "#141414",
         "tab.inactive_background": "#121212",
         "editor.background": "#141414",
